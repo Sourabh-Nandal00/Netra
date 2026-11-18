@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NETRA Robot Monitoring System</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <header class="top-header">
+        <div class="banner">
+            <!-- Logo-->
+            <div class="logo">
+                N
+            </div>
+        <div>
+            <h1>Netra</h1>
+            <p>Robot Monitoring System</p>
+        </div>
+        </div>
+        <nav class="navbar">
+        <a href="#">Dashboard</a>
+        <a href="#">Telemetry</a>
+        <a href="#">Fleet</a>
+        <a href="#">Alerts</a>
+        </nav>
+
+        <!-- System time-->
+         <div class="system-time">
+            <span class="online-dot"></span>
+            <span>SYSTEM ONLINE</span>
+            <strong id="clock">--:--:--</strong>
+         </div>
+
+         <div class="dispatch-button">
+            <button>+ DISPATCH MISSION</button>
+         </div>
+         </header>
+         <!--===Main Dashboard===-->
+            <main class="page">
+                <section class="dashboard-stats">
+                    <article class="stat-card">
+                        <span> Rover Online</span>
+                        <h2 id ="online-count"> 6 / 6 </h2>
+                        <p> Active Rovers</p>
+                    </article>
+                    <article class="stat-card">
+                        <span> Average Battery</span>
+                        <h2 id = "Average-Battery"> 70%</h2>
+                        <p> Average Battery Level</p>
+                    </article>
+                    <article class="stat-card">
+                        <span> Alerts </span>
+                        <h2 id = "alert-count"> 0</h2>
+                        <p>Active ALerts</p>
+                    </article>
+                    <article class="stat-card">
+                        <span> Distance Total</span>
+                        <h2 id = "Distance"> 20.3km </h2>
+                        <p>Total Distance Covered</p>
+                    </article>
+                </section>
+                </main>
+    <script src = "Script.js"></script>
+</body>
+</html>

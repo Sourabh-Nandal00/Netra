@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f2f2f2;
+    color: #333;
+    font-family: cursive;
+    min-height: 100vh;
+}
+
+.top-header {
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #222;
+    color: #f2f2f2;
+    border-bottom: 1px solid #222;
+    gap: 20px;
+}
+
+.banner {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex: 1;
+}
+
+.logo {
+    background: #bdbdbd;
+    color: #222;
+    border-radius: 50px;
+    padding: 12px 16px;
+    font-size: 20px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.banner h1 {
+    color: #bdbdbd;
+    font-size: 28px;
+    letter-spacing: 3px;
+}
+
+.banner p {
+    color: #aaa;
+    font-size: 9px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navbar a {
+    color: #f2f2f2;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.navbar a:hover {
+    color: #505050;
+}
+
+.system-time{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #f2f2f2;
+    font-size: 14px;
+}
+
+.online-dot{
+    width: 10px;
+    height: 10px;
+    background: #02f82b;
+    border-radius: 50%;
+}
+
+#clock {
+    font-size: 14px;
+    margin-left: 5px;
+    color: #f2f2f2;
+}
+
+button{
+    background: #777;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+button:hover{
+    background: #555;
+}
+
+button, input, select{
+    font-family: cursive;
+}
+
+/* Main Dashboard */
+.page {
+    padding: 35px 5%;
+}
+
+.page p {
+    color: #777;
+}
+
+/* ================= DASHBOARD STATISTICS ================= */
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: #fff;
+    border: 1px solid #d6d6d6;
+    border-radius: 12px;
+    padding: 22px;
+    transition: 0.2s;
+}
+
+.stat-card:hover {
+    border-color: #777;
+    transform: translateY(-3px);
+}
+
+.stat-card span {
+    color: #666;
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.stat-card h2 {
+    color: #333;
+    font-size: 29px;
+    margin: 14px 0 8px;
+}
+
+.stat-card p {
+    color: #777;
+    font-size: 12px;
+}
