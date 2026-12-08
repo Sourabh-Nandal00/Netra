@@ -1,28 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
+
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NETRA Robot Monitoring System</title>
     <link rel="stylesheet" href="Style.css">
-    </head>
-    <body>
+</head>
+
+<body>
     <header class="top-header">
         <div class="banner">
             <!-- Logo-->
             <div class="logo">
                 N
             </div>
-        <div>
-            <h1>Netra</h1>
-            <p>Robot Monitoring System</p>
-        </div>
+            <div>
+                <h1>Netra</h1>
+                <p>Robot Monitoring System</p>
+            </div>
         </div>
         <nav class="navbar">
-        <a href="#">Dashboard</a>
-        <a href="#">Telemetry</a>
-        <a href="#">Fleet</a>
-        <a href="#">Alerts</a>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#">Telemetry</a>
+            <a href="#fleet">Fleet</a>
+            <a href="#">Alerts</a>
         </nav>
         <!-- System time-->
         <div class="system-time">
@@ -33,32 +35,94 @@
         <div class="dispatch-button">
             <button>+ DISPATCH MISSION</button>
         </div>
-        </header>
-        <!--===Main Dashboard===-->
-            <main class="page">
-                <section class="dashboard-stats">
-                    <article class="stat-card">
-                        <span> Rover Online</span>
-                        <h2 id ="online-count"> 6 / 6 </h2>
-                        <p> Active Rovers</p>
-                    </article>
-                    <article class="stat-card">
-                        <span> Average Battery</span>
-                        <h2 id = "Average-Battery"> 70%</h2>
-                        <p> Average Battery Level</p>
-                    </article>
-                    <article class="stat-card">
-                        <span> Alerts </span>
-                        <h2 id = "alert-count"> 0</h2>
-                        <p>Active ALerts</p>
-                    </article>
-                    <article class="stat-card">
-                        <span> Distance Total</span>
-                        <h2 id = "Distance"> 20.3km </h2>
-                        <p>Total Distance Covered</p>
-                    </article>
-                </section>
-                </main>
-    <script src = "Script.js"></script>
+    </header>
+    <!--===Main Dashboard===-->
+    <main class="page">
+        <section class="dashboard-stats">
+            <article class="stat-card">
+                <span> Rover Online</span>
+                <h2 id="online-count"> 6 / 6 </h2>
+                <p> Active Rovers</p>
+            </article>
+            <article class="stat-card">
+                <span> Average Battery</span>
+                <h2 id="Average-Battery"> 70%</h2>
+                <p> Average Battery Level</p>
+            </article>
+            <article class="stat-card">
+                <span> Alerts </span>
+                <h2 id="alert-count"> 0</h2>
+                <p>Active ALerts</p>
+            </article>
+            <article class="stat-card">
+                <span> Distance Total</span>
+                <h2 id="Distance"> 20.3km </h2>
+                <p>Total Distance Covered</p>
+            </article>
+        </section>
+        <section id="dashboard" class="section-heading">
+            <div>
+                <h2>Fleet Overview</h2>
+                <p>Monitor all campus rover activities.</p>
+            </div>
+            <span class="live-tag">● LIVE MONITORING</span>
+        </section>
+        <section class="panel" id="fleet">
+            <div class="panel-title">
+                <div>
+                    <h2>Fleet Management</h2>
+                    <p>Campus rover information</p>
+                </div>
+                <input type="search" id="rover-search" placeholder="Search rover or zone...">
+            </div>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rover ID</th>
+                            <th>Zone</th>
+                            <th>Status</th>
+                            <th>Battery</th>
+                            <th>Temperature</th>
+                            <th>Sonar Distance</th>
+                            <th>Speed</th>
+                        </tr>
+                    </thead>
+                    <tbody id="fleet-body">
+                        <tr>
+                            <td>Rover-01</td>
+                            <td>North Lawn</td>
+                            <td>Online</td>
+                            <td>82%</td>
+                            <td>24.6°C</td>
+                            <td>1.8 m</td>
+                            <td>0.6 m/s</td>
+                        </tr>
+                        <tr>
+                            <td>Rover-02</td>
+                            <td>Library Walk</td>
+                            <td>Online</td>
+                            <td>67%</td>
+                            <td>26.1°C</td>
+                            <td>2.4 m</td>
+                            <td>0.4 m/s</td>
+                        </tr>
+                        <tr>
+                            <td>Rover-03</td>
+                            <td>Engineering Block</td>
+                            <td>Charging</td>
+                            <td>41%</td>
+                            <td>23.8°C</td>
+                            <td>1.2 m</td>
+                            <td>0.0 m/s</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="table-note">Select a rover row to view its sensor readings and telemetry history.</p>
+        </section>
+    </main>
+    <script src="Script.js"></script>
 </body>
+
 </html>
