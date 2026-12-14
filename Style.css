@@ -11,7 +11,7 @@ html {
 body {
   background: #090909;
   color: #eee7d2;
-  font-family: cursive;
+  font-family: "Segoe UI", Arial, sans-serif;
   min-height: 100vh;
 }
 
@@ -108,7 +108,7 @@ button:hover {
 button,
 input,
 select {
-  font-family: cursive;
+  font: inherit;
 }
 
 /* Main Dashboard */
@@ -276,4 +276,166 @@ tbody td:nth-child(3) {
 
 .table-note {
   margin-top: 12px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.metric-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 20px 0 12px;
+}
+
+.metric-heading h3 {
+  color: #d4af37;
+  font-size: 14px;
+}
+
+.metric-heading span {
+  color: #b8b09a;
+  font-size: 11px;
+}
+
+.sensor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+  gap: 12px;
+}
+
+.sensor-card {
+  min-width: 0;
+  padding: 18px;
+  background: #151515;
+  border: 1px solid #3b3215;
+  border-radius: 12px;
+}
+
+.sensor-card span {
+  display: block;
+  margin-bottom: 8px;
+  color: #c0b27a;
+  font-size: 11px;
+}
+
+.sensor-card strong {
+  color: #e3c455;
+  font-size: clamp(20px, 2.4vw, 29px);
+}
+
+#telemetry-history-select {
+  padding: 8px 10px;
+  color: #eee7d2;
+  background: #0d0d0d;
+  border: 1px solid #5e4d1b;
+  border-radius: 7px;
+}
+
+#telemetry-chart {
+  display: block;
+  width: 100%;
+  height: 220px;
+  background: #151515;
+  border: 1px solid #3b3215;
+  border-radius: 8px;
+}
+
+.metric-note {
+  margin-top: 10px;
+  color: #b8b09a;
+  font-size: 11px;
+}
+
+.zone-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+}
+
+.zone-card {
+  padding: 18px 12px;
+  color: #eee7d2;
+  background: #151515;
+  border: 1px solid #3b3215;
+  border-radius: 12px;
+  text-align: center;
+}
+
+@media (max-width: 1050px) {
+  .top-header {
+    flex-wrap: wrap;
+  }
+
+  .banner {
+    flex: 1 1 100%;
+  }
+
+  .dashboard-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .dashboard-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .navbar {
+    gap: 18px;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+  }
+
+  .page {
+    padding: 24px 4%;
+  }
+}
+
+@media (max-width: 540px) {
+  .dashboard-stats {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .top-header {
+    gap: 14px;
+    padding: 16px 4%;
+  }
+
+  .navbar {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .system-time {
+    margin-left: auto;
+  }
+
+  .section-heading {
+    flex-direction: column;
+  }
+
+  .panel {
+    padding: 16px;
+  }
+
+  .panel-title {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  #rover-search {
+    width: 100%;
+  }
+
+  .zone-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
